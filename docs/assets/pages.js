@@ -1,6 +1,6 @@
 // Mounts the demos on each docs page.
-import * as G from "./graphics.js?v=049ecde060";
-import { mountRunboxes, KATEX_BASE } from "./runbox.js?v=049ecde060";
+import * as G from "./graphics.js?v=39a55507f4";
+import { mountRunboxes, KATEX_BASE } from "./runbox.js?v=39a55507f4";
 
 // ---------------------------------------------------------------- helpers
 
